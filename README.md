@@ -1,206 +1,346 @@
-# DEVELOPER_OS_024
+# DEVELOPER_OS_024 — Release Notes v0.2
 
-### A Developer-Focused Linux Distribution Built on Ubuntu
+## Developer Edition | Ubuntu-Based Linux Distribution
 
-**DEVELOPER_OS_024** is a customized Ubuntu-based Linux distribution designed to provide developers with a clean desktop experience and a ready-to-use development environment.
-
-The project aims to reduce the time spent configuring a new Linux installation by bringing together essential programming languages, development tools, editors, API testing applications, terminal customization, and project creation utilities in one operating system.
-
-Built on Ubuntu 24.04.5 LTS, the distribution uses the GNOME desktop environment with a customized WhiteSur-inspired appearance and Nord-themed terminal.
-
-> **Current development target:** ARM64 (AArch64)  
-> **Base operating system:** Ubuntu 24.04.5 LTS  
-> **Ubuntu release codename:** Noble Numbat  
-> **Desktop environment:** GNOME  
-> **ISO name:** `developer-os-0.2.iso`  
-> **Project version:** 0.2 – Development Build
+<escape>**Release:**</escape> 0.2 Development Build  
+**Project:** DEVELOPER_OS_024  
+**Base OS:** Ubuntu 24.04.5 LTS  
+**Architecture:** ARM64 / AArch64  
+**Desktop Environment:** GNOME  
+**ISO File:** `developer-os-0.2.iso`  
+**ISO Volume Label:** `DEVELOPER_OS_024`  
+**Build Tool:** Cubic  
+**Status:** Active Development
 
 ---
 
-## 1. Project Vision
+# 1. About This Release
 
-The primary objective is to create a Linux distribution specifically for software developers, full-stack engineers, mobile application developers, and programmers.
+DEVELOPER_OS_024 v0.2 is an early development release of a customized Ubuntu-based Linux distribution designed for software developers.
 
-A traditional Linux installation often requires developers to install and configure multiple tools manually, including:
+The main purpose of this release is to create a development-focused operating system where developers can work with different programming languages, frameworks, databases, version-control tools, and development applications without manually configuring every part of a new Ubuntu installation.
 
-- Programming language runtimes.
-- Package managers.
-- Development frameworks.
-- Code editors.
-- Database tools.
-- Git and version control utilities.
-- API testing applications.
-- Terminal configurations.
-- Project directory structures.
+The distribution focuses on providing a consistent development environment for:
 
-DEVELOPER_OS_024 brings these development essentials together into a single environment.
+- Full-stack developers.
+- Frontend developers.
+- Backend developers.
+- Mobile application developers.
+- Java developers.
+- Python developers.
+- PHP and Laravel developers.
+- JavaScript and Node.js developers.
+- C and C++ developers.
+- Rust developers.
+- Students and programmers learning software development.
 
-### Core objectives
+The operating system is built on Ubuntu 24.04.5 LTS and uses GNOME as its desktop environment.
 
-1. Provide a clean and professional developer-oriented desktop.
-2. Include commonly used programming languages and development tools.
-3. Provide a consistent terminal and development experience.
-4. Simplify the creation of new software projects.
-5. Reduce repetitive environment configuration.
-6. Keep optional heavyweight tools and AI models installable on demand.
-7. Maintain Ubuntu compatibility wherever possible.
+The current release targets ARM64 systems. An AMD64 version will be developed and distributed separately.
+
+## Release objectives
+
+This release establishes the foundation for a developer-oriented operating system.
+
+The main objectives are:
+
+1. Provide a customized GNOME desktop experience.
+2. Prepare a multi-language development environment.
+3. Provide commonly used developer applications.
+4. Simplify terminal-based development workflows.
+5. Introduce custom project-generation utilities.
+6. Organize development projects in a consistent directory structure.
+7. Prepare the foundation for integrated AI development tools.
+8. Produce a bootable customized Ubuntu ARM64 ISO.
 
 ---
 
-## 2. System Architecture
+# 2. Operating System Foundation
 
-| Component | Technology |
+## 2.1 Ubuntu 24.04.5 LTS
+
+DEVELOPER_OS_024 uses Ubuntu 24.04.5 LTS as its base operating system.
+
+Ubuntu provides the underlying Linux system, package management, drivers, libraries, security updates, and application compatibility.
+
+### Why Ubuntu?
+
+Ubuntu provides:
+
+- A large software repository.
+- APT package management.
+- Strong developer documentation.
+- Support for multiple programming languages.
+- Compatibility with common development frameworks.
+- GNOME desktop integration.
+- Long-term support release infrastructure.
+
+### Technologies
+
+| Technology | Purpose |
 |---|---|
-| Base distribution | Ubuntu 24.04.5 LTS |
-| Linux architecture | ARM64 / AArch64 |
-| Kernel | Ubuntu Linux kernel |
-| Desktop environment | GNOME |
-| Display system | Ubuntu-supported display stack |
-| Desktop customization | GNOME themes and extensions |
-| Terminal | GNOME Terminal |
-| Terminal color scheme | Nord |
-| Terminal font | JetBrains Mono |
-| ISO customization | Cubic |
-| ISO generation | xorriso |
-| Virtual machine testing | QEMU / UTM |
-| Package management | APT and Ubuntu package repositories |
-| Application packaging | Ubuntu-supported package formats |
+| Ubuntu 24.04.5 LTS | Base operating system |
+| Linux kernel | Hardware and system management |
+| APT | System package management |
+| systemd | Service and system initialization |
+| GNOME | Graphical desktop environment |
+| Bash | Default shell environment |
 
-### Ubuntu compatibility
+### Useful commands
 
-The distribution retains Ubuntu's underlying system identity and release compatibility:
-
-- Distribution ID: `ubuntu`
-- Version ID: `24.04`
-- Codename: `noble`
-
-The custom DEVELOPER_OS_024 branding is applied without unnecessarily replacing Ubuntu's underlying package-management and system infrastructure.
-
-This allows the system to continue benefiting from Ubuntu repositories, package updates, and compatible software.
-
----
-
-## 3. Desktop Environment and UI Customization
-
-The desktop experience is based on GNOME, customized to provide a modern, minimal, developer-friendly interface.
-
-### 3.1 GNOME Desktop
-
-GNOME provides the primary graphical environment.
-
-It is responsible for:
-
-- Desktop and window management.
-- Application launching.
-- System settings.
-- Notifications.
-- Workspace management.
-- File management.
-- Desktop integration.
-
-The objective is to maintain a familiar Linux desktop while improving its appearance and usability for development work.
-
-### 3.2 WhiteSur-Inspired Appearance
-
-The desktop uses a WhiteSur-inspired visual direction.
-
-Customization includes:
-
-- GTK-compatible desktop themes.
-- Consistent application appearance.
-- Modern window styling.
-- Desktop visual assets.
-- Customized GNOME defaults.
-
-The implementation prioritizes GNOME-compatible themes rather than installing themes designed exclusively for KDE Plasma.
-
-### 3.3 Nord Terminal Theme
-
-The terminal has a customized Nord-inspired profile.
-
-| Setting | Configuration |
-|---|---|
-| Color scheme | Nord |
-| Font | JetBrains Mono |
-| Font size | 11 |
-| Scrollback | Unlimited |
-| Terminal bell | Disabled |
-| Cursor | I-beam |
-
-The terminal configuration is designed for readability during long development sessions.
-
-### 3.4 Icons, Cursors and Fonts
-
-The desktop customization includes:
-
-- Papirus-inspired icon styling.
-- Customized cursor assets.
-- JetBrains Mono typography.
-- Consistent visual styling across the desktop.
-
-### 3.5 Desktop Layout
-
-The intended desktop experience includes:
-
-- GNOME application launcher.
-- Application dock and panel customization.
-- Developer-oriented application shortcuts.
-- Consistent desktop menus.
-- Customized wallpaper and branding.
-
----
-
-## 4. Developer Toolchain
-
-DEVELOPER_OS_024 is designed to support multiple development ecosystems from one installation.
-
-### 4.1 Git and GitHub
-
-**Technologies:** Git, GitHub CLI (`gh`)
-
-Git provides distributed version control.
-
-GitHub CLI enables developers to interact with GitHub from the terminal.
-
-Common workflows include:
-
-- Initialize repositories.
-- Clone remote repositories.
-- Create commits.
-- Manage branches.
-- Push and pull changes.
-- Work with GitHub repositories and pull requests.
-
-Example:
+Check the operating system:
 
 ```bash
+cat /etc/os-release
+```
+
+Check the kernel:
+
+```bash
+uname -a
+```
+
+Check system architecture:
+
+```bash
+uname -m
+dpkg --print-architecture
+```
+
+Expected architecture for the current release:
+
+```text
+aarch64
+arm64
+```
+
+Update the operating system:
+
+```bash
+sudo apt update
+sudo apt upgrade
+```
+
+---
+
+# 3. Desktop Environment
+
+## 3.1 GNOME Desktop
+
+The distribution uses GNOME as its primary desktop environment.
+
+GNOME provides the graphical user interface used for everyday operating-system interaction.
+
+### Desktop functionality
+
+- Application launcher.
+- Application overview.
+- Window management.
+- Workspace management.
+- System settings.
+- Notifications.
+- File management.
+- Desktop application integration.
+- Keyboard shortcuts.
+
+### Why GNOME?
+
+GNOME provides a clean desktop architecture and integrates well with Ubuntu.
+
+The customization focuses on improving the developer experience without replacing the underlying desktop environment.
+
+## 3.2 WhiteSur-Inspired Desktop Appearance
+
+The desktop follows a modern WhiteSur-inspired visual direction.
+
+The objective is to create a clean, consistent, professional interface.
+
+### Customization areas
+
+- GTK application theme.
+- Window appearance.
+- Application icons.
+- Cursor theme.
+- Desktop wallpaper.
+- Panel and dock appearance.
+- Application menus.
+- Typography.
+
+The implementation uses GNOME-compatible themes and assets.
+
+KDE Plasma-only themes are not treated as compatible GNOME themes.
+
+## 3.3 Nord Terminal Appearance
+
+The terminal uses a Nord-inspired color scheme.
+
+Nord is a dark color palette designed to provide a consistent and comfortable visual experience.
+
+### Terminal configuration
+
+| Property | Configuration |
+|---|---|
+| Theme direction | Nord |
+| Font | JetBrains Mono |
+| Font size | 11 |
+| Cursor style | I-beam |
+| Terminal bell | Disabled |
+| Scrollback | Unlimited |
+
+### Why this matters for developers
+
+Developers spend significant time inside terminals running:
+
+- Build commands.
+- Development servers.
+- Package installations.
+- Git commands.
+- Database commands.
+- Scripts.
+- Debugging tools.
+
+A consistent terminal appearance makes long development sessions easier to work with.
+
+## 3.4 Developer Typography
+
+The terminal uses JetBrains Mono.
+
+JetBrains Mono is a monospaced font designed for programming.
+
+Its features include:
+
+- Clear character distinction.
+- Consistent character spacing.
+- Readable punctuation.
+- Programming-oriented glyph design.
+
+This helps when reading code, commands, logs, and error messages.
+
+---
+
+# 4. Developer Toolchain
+
+The distribution is designed to support multiple programming ecosystems.
+
+This section explains the role of each technology and the basic commands developers use.
+
+## 4.1 Git — Version Control
+
+**Technology:** Git
+
+Git is a distributed version-control system.
+
+It allows developers to track source-code changes, create branches, manage commits, and collaborate with other developers.
+
+### Developer features
+
+- Repository initialization.
+- Source-code tracking.
+- Commit management.
+- Branch creation.
+- Branch switching.
+- Remote repository integration.
+- Merge operations.
+- Change inspection.
+
+### Basic workflow
+
+Check Git:
+
+```bash
+git --version
+```
+
+Configure your identity:
+
+```bash
+git config --global user.name "Your Name"
+git config --global user.email "you@example.com"
+```
+
+Create a repository:
+
+```bash
+mkdir my-project
+cd my-project
 git init
+```
+
+Add and commit files:
+
+```bash
 git add .
 git commit -m "Initial commit"
 ```
 
-### 4.2 JavaScript and Node.js Development
+Create a branch:
+
+```bash
+git switch -c feature/new-feature
+```
+
+### GitHub CLI
+
+**Technology:** GitHub CLI (`gh`)
+
+GitHub CLI allows developers to interact with GitHub directly from the terminal.
+
+Check installation:
+
+```bash
+gh --version
+```
+
+Authenticate:
+
+```bash
+gh auth login
+```
+
+Clone a repository:
+
+```bash
+gh repo clone OWNER/REPOSITORY
+```
+
+Git and GitHub CLI provide the foundation for repository-based development workflows.
+
+---
+
+## 4.2 Node.js — JavaScript Backend Development
 
 **Technologies:** Node.js, npm, pnpm
 
-Node.js provides a JavaScript runtime for backend development, command-line utilities, and JavaScript-based development tooling.
+Node.js is a JavaScript runtime that allows JavaScript applications to execute outside a browser.
 
-Included ecosystem:
+It is commonly used for backend development, APIs, command-line utilities, build tools, and JavaScript-based development environments.
 
-- Node.js – JavaScript runtime.
-- npm – Default Node.js package manager.
-- pnpm – Efficient package manager with content-addressable storage.
+### Included ecosystem
 
-Useful for:
+**Node.js**
 
-- Node.js backend development.
+Executes JavaScript applications.
+
+**npm**
+
+The default package manager included with Node.js.
+
+**pnpm**
+
+An alternative package manager designed for efficient dependency management and disk usage.
+
+### Developer use cases
+
+- REST API development.
+- Backend services.
 - React applications.
 - React Native applications.
-- Expo projects.
-- JavaScript tooling.
-- REST API development.
+- Expo applications.
+- CLI development.
+- JavaScript automation.
+- Frontend build systems.
 
-Example:
+### Check installation
 
 ```bash
 node --version
@@ -208,101 +348,376 @@ npm --version
 pnpm --version
 ```
 
-### 4.3 Python Development
+### Create a Node.js project
+
+```bash
+mkdir node-api
+cd node-api
+npm init -y
+```
+
+Install Express:
+
+```bash
+npm install express
+```
+
+Create `server.js`:
+
+```javascript
+const express = require("express");
+
+const app = express();
+
+app.get("/", (req, res) => {
+  res.json({
+    message: "Welcome to DEVELOPER_OS_024"
+  });
+});
+
+app.listen(3000, () => {
+  console.log("Server running on port 3000");
+});
+```
+
+Run the application:
+
+```bash
+node server.js
+```
+
+Open:
+
+```text
+http://localhost:3000
+```
+
+### Using pnpm
+
+```bash
+pnpm init
+pnpm add express
+pnpm install
+```
+
+---
+
+## 4.3 Python — Automation, Backend and AI Development
 
 **Technologies:** Python 3, pip, venv
 
-Python support is intended for scripting, backend development, automation, and AI-related development.
+Python is a general-purpose programming language used in backend development, automation, scripting, data processing, and AI development.
 
-Features:
+### Components
 
-- Python interpreter.
-- pip package management.
-- Virtual environment support.
-- Isolated project dependencies.
+**Python 3**
 
-Example:
+The Python interpreter.
+
+**pip**
+
+The Python package installer.
+
+**venv**
+
+The built-in virtual-environment module.
+
+### Developer use cases
+
+- Python backend applications.
+- Flask and Django development.
+- Automation scripts.
+- Data processing.
+- API integration.
+- Machine-learning experiments.
+- Developer utilities.
+
+### Check installation
+
+```bash
+python3 --version
+pip3 --version
+```
+
+### Create a Python project
+
+```bash
+mkdir python-api
+cd python-api
+```
+
+Create a virtual environment:
 
 ```bash
 python3 -m venv .venv
+```
+
+Activate it:
+
+```bash
 source .venv/bin/activate
+```
+
+Install a dependency:
+
+```bash
 pip install requests
 ```
 
-### 4.4 Java Development
+Create `main.py`:
+
+```python
+import requests
+
+response = requests.get("https://api.github.com")
+
+print(response.status_code)
+print(response.json())
+```
+
+Run:
+
+```bash
+python main.py
+```
+
+Deactivate the environment:
+
+```bash
+deactivate
+```
+
+### Why virtual environments?
+
+Virtual environments isolate project dependencies.
+
+For example, two Python applications can use different versions of the same package without affecting each other.
+
+---
+
+## 4.4 Java — Enterprise and Backend Development
 
 **Technologies:** OpenJDK 21, Maven, Gradle
 
-Java provides support for enterprise applications, backend systems, and Android-related development workflows.
+Java provides support for enterprise software, backend applications, APIs, and large-scale application development.
 
-Components:
+### Components
 
-- Java Development Kit 21.
-- Maven build automation.
-- Gradle build automation.
+**OpenJDK 21**
 
-Useful for:
+The Java Development Kit used to compile and execute Java applications.
 
-- Spring Boot applications.
-- Java REST APIs.
-- Enterprise backend systems.
+**Maven**
+
+A project management and build automation tool.
+
+**Gradle**
+
+A flexible build automation system used in Java and Android-related development.
+
+### Developer use cases
+
+- Java applications.
+- Spring Boot APIs.
+- Enterprise applications.
+- Backend services.
 - Build automation.
+- Android-related development workflows.
 
-Example:
+### Check installation
 
 ```bash
 java --version
+javac --version
 mvn --version
 gradle --version
 ```
 
-### 4.5 PHP Development
+### Create a basic Java application
+
+Create a project:
+
+```bash
+mkdir java-app
+cd java-app
+```
+
+Create `Main.java`:
+
+```java
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("Welcome to DEVELOPER_OS_024");
+    }
+}
+```
+
+Compile:
+
+```bash
+javac Main.java
+```
+
+Run:
+
+```bash
+java Main
+```
+
+### Maven workflow
+
+For an existing Maven project:
+
+```bash
+mvn clean
+mvn compile
+mvn test
+mvn package
+```
+
+### Gradle workflow
+
+For an existing Gradle project:
+
+```bash
+gradle build
+gradle test
+```
+
+---
+
+## 4.5 PHP — Web and Backend Development
 
 **Technologies:** PHP, Composer, Laravel
 
-PHP support provides a development environment for web applications and backend services.
+PHP is a server-side programming language used to build web applications and APIs.
 
-Components:
+### Components
 
-- PHP runtime.
-- Composer dependency manager.
-- Laravel development ecosystem.
+**PHP**
 
-Useful for:
+Executes PHP applications.
 
-- PHP applications.
-- Laravel APIs.
-- Web backend development.
+**Composer**
+
+Manages PHP project dependencies.
+
+**Laravel**
+
+A PHP framework for building web applications and backend APIs.
+
+### Developer use cases
+
+- REST APIs.
+- Web applications.
+- Laravel backend services.
+- Authentication systems.
 - Database-driven applications.
+- Server-side development.
 
-Example:
+### Check installation
 
 ```bash
 php --version
 composer --version
 ```
 
-### 4.6 C and C++ Development
+### Create a basic PHP project
+
+```bash
+mkdir php-app
+cd php-app
+```
+
+Create `index.php`:
+
+```php
+<?php
+
+echo "Welcome to DEVELOPER_OS_024";
+
+?>
+```
+
+Run using PHP's development server:
+
+```bash
+php -S localhost:8000
+```
+
+Open:
+
+```text
+http://localhost:8000
+```
+
+### Composer workflow
+
+Initialize a project:
+
+```bash
+composer init
+```
+
+Install dependencies:
+
+```bash
+composer install
+```
+
+### Laravel workflow
+
+If the Laravel installer or Composer project template is available:
+
+```bash
+composer create-project laravel/laravel laravel-app
+```
+
+Start the application:
+
+```bash
+cd laravel-app
+php artisan serve
+```
+
+Open:
+
+```text
+http://127.0.0.1:8000
+```
+
+---
+
+## 4.6 C and C++ — Native Development
 
 **Technologies:** GCC, G++, CMake
 
-The C/C++ development environment supports native application development and compilation.
+C and C++ are programming languages used for native software, system programming, and performance-focused applications.
 
-Components:
+### Components
 
-- GCC compiler.
-- G++ compiler.
-- CMake build system.
+**GCC**
 
-Useful for:
+GNU Compiler Collection.
+
+**G++**
+
+GNU C++ compiler.
+
+**CMake**
+
+A cross-platform build-system generator.
+
+### Developer use cases
 
 - Native applications.
-- System programming.
-- CLI applications.
+- CLI utilities.
+- System-level programming.
 - Performance-oriented software.
-- Open-source development.
+- Libraries.
+- Cross-platform applications.
 
-Example:
+### Check installation
 
 ```bash
 gcc --version
@@ -310,259 +725,512 @@ g++ --version
 cmake --version
 ```
 
-### 4.7 Rust Development
+### Create a C program
+
+Create `hello.c`:
+
+```c
+#include <stdio.h>
+
+int main() {
+    printf("Welcome to DEVELOPER_OS_024\n");
+    return 0;
+}
+```
+
+Compile:
+
+```bash
+gcc hello.c -o hello
+```
+
+Run:
+
+```bash
+./hello
+```
+
+### Create a C++ program
+
+Create `hello.cpp`:
+
+```cpp
+#include <iostream>
+
+int main() {
+    std::cout << "Welcome to DEVELOPER_OS_024" << std::endl;
+    return 0;
+}
+```
+
+Compile:
+
+```bash
+g++ hello.cpp -o hello
+```
+
+Run:
+
+```bash
+./hello
+```
+
+---
+
+## 4.7 Rust — Systems Programming
 
 **Technology:** Rust
 
-Rust is included in the planned development toolchain for systems programming and performance-focused applications.
+Rust is a systems programming language focused on performance and memory safety.
 
-Typical use cases:
+It is suitable for command-line tools, system utilities, and performance-sensitive applications.
 
-- CLI tools.
+### Developer use cases
+
+- CLI applications.
 - Systems programming.
-- High-performance applications.
-- Memory-safe software.
+- High-performance services.
+- Memory-safe native applications.
+- Developer tooling.
 
-### 4.8 Database Development
+### Check installation
 
-**Technologies:** SQLite, PostgreSQL
+```bash
+rustc --version
+cargo --version
+```
 
-Database support provides the foundation for local development and backend application development.
+### Create a Rust project
 
-**SQLite**
+If Rust and Cargo are installed:
 
-- Lightweight relational database.
-- File-based storage.
-- Useful for local applications and testing.
+```bash
+cargo new rust-app
+cd rust-app
+```
 
-**PostgreSQL**
+Run:
 
-- Relational database server.
-- Advanced SQL functionality.
-- Suitable for backend and enterprise applications.
+```bash
+cargo run
+```
+
+Build:
+
+```bash
+cargo build
+```
+
+Create an optimized release build:
+
+```bash
+cargo build --release
+```
 
 ---
 
-## 5. Development Applications
+# 5. Database Development
 
-### 5.1 Visual Studio Code
+Database tools support backend development and local application testing.
+
+## 5.1 SQLite
+
+SQLite is a lightweight relational database engine.
+
+Unlike traditional database servers, SQLite stores data in a database file.
+
+### Use cases
+
+- Local application storage.
+- Testing.
+- Prototyping.
+- Small backend applications.
+- Embedded databases.
+
+### Check installation
+
+```bash
+sqlite3 --version
+```
+
+Create a database:
+
+```bash
+sqlite3 app.db
+```
+
+Create a table:
+
+```sql
+CREATE TABLE users (
+    id INTEGER PRIMARY KEY,
+    name TEXT NOT NULL
+);
+```
+
+Insert a record:
+
+```sql
+INSERT INTO users (name) VALUES ('Developer');
+```
+
+Read records:
+
+```sql
+SELECT * FROM users;
+```
+
+Exit:
+
+```text
+.exit
+```
+
+## 5.2 PostgreSQL
+
+PostgreSQL is an advanced relational database management system.
+
+It is commonly used in enterprise backend applications and data-intensive systems.
+
+### Use cases
+
+- Backend APIs.
+- Enterprise applications.
+- Relational data management.
+- Complex SQL queries.
+- Multi-user database systems.
+
+### Check installation
+
+```bash
+psql --version
+```
+
+Connect to a database:
+
+```bash
+psql -U postgres
+```
+
+Create a database:
+
+```sql
+CREATE DATABASE developer_db;
+```
+
+List databases:
+
+```sql
+\l
+```
+
+Connect to a database:
+
+```sql
+\c developer_db
+```
+
+Exit:
+
+```text
+\q
+```
+
+**Note:** PostgreSQL server availability and initial user authentication depend on the installed package and system configuration.
+
+---
+
+# 6. Developer Applications
+
+## 6.1 Visual Studio Code
 
 **Application:** Visual Studio Code
 
-VS Code is the primary graphical code editor.
+VS Code is the primary code-editor integration planned for the developer environment.
 
-It provides:
+It provides a graphical interface for editing, debugging, and managing source code.
 
-- Source-code editing.
+### Developer features
+
 - Syntax highlighting.
-- Extensions.
+- Code completion through extensions.
 - Integrated terminal.
-- Debugging support.
 - Git integration.
-- Language-specific development workflows.
+- Debugging.
+- File and folder navigation.
+- Language-specific extensions.
+- Workspace management.
 
-The distribution includes VS Code with selected developer extensions.
+### Example workflow
 
-### 5.2 Bruno API Client
+Open a project:
 
-**Application:** Bruno
+```bash
+code .
+```
 
-Bruno is used for API development and testing.
+Open a specific file:
 
-Features include:
+```bash
+code main.js
+```
 
-- REST API requests.
-- HTTP methods.
-- Request headers.
-- Query parameters.
-- Request bodies.
-- Authentication testing.
-- API response inspection.
-- Collection-based API organization.
+Open a folder:
 
-It provides a local-first alternative to browser-dependent API testing workflows.
+```bash
+code ~/Projects
+```
 
-### 5.3 Gitg
+### Recommended extensions
 
-**Application:** Gitg
+Developers can install extensions according to their preferred stack.
 
-Gitg provides a graphical interface for Git repositories.
+Examples:
 
-It helps developers:
+- Python.
+- Java Extension Pack.
+- PHP Intelephense.
+- ESLint.
+- Prettier.
+- C/C++.
+- Rust Analyzer.
+- GitLens.
 
-- Inspect commit history.
-- Browse branches.
-- Review repository changes.
-- Understand Git history visually.
-
-### 5.4 GNOME System Monitor
-
-**Application:** GNOME System Monitor
-
-Used to inspect system resource utilization.
-
-It helps monitor:
-
-- CPU usage.
-- Memory usage.
-- Running processes.
-- System resource consumption.
-
-### 5.5 Web Browser
-
-The distribution retains browser access for:
-
-- Developer documentation.
-- Package downloads.
-- GitHub.
-- Online development tools.
-- Technical research.
+Extension availability depends on the configured VS Code distribution and extension marketplace.
 
 ---
 
-## 6. Custom Developer Utilities
+## 6.2 Bruno — API Development and Testing
 
-The project is intended to provide custom command-line utilities that simplify common developer tasks.
+**Application:** Bruno
 
-### 6.1 Developer Project Generator
+Bruno is an API client designed for creating and testing HTTP requests.
 
-**Command:** `dev-project`
+It is useful for developers building backend services and REST APIs.
 
-**Location:** `/usr/local/bin/dev-project`
+### Features
 
-This utility provides a common interface for generating new software projects.
+- GET requests.
+- POST requests.
+- PUT requests.
+- PATCH requests.
+- DELETE requests.
+- Request headers.
+- Query parameters.
+- JSON request bodies.
+- Authentication configuration.
+- Response inspection.
+- API collections.
 
-Supported project types in the current implementation:
+### Example API testing workflow
 
-| Project type | Purpose |
-|---|---|
-| Node.js | JavaScript backend and CLI projects |
-| Python | Python applications and scripts |
-| PHP | PHP applications |
-| Java | Java applications |
-| React Native / Expo | Cross-platform mobile applications |
+Start a Node.js API:
 
-Example:
+```bash
+node server.js
+```
+
+Open Bruno.
+
+Create a new HTTP request:
+
+```text
+GET http://localhost:3000
+```
+
+Send the request.
+
+Inspect the response body, HTTP status code, and response headers.
+
+For a POST request, configure:
+
+```text
+POST http://localhost:3000/users
+```
+
+Example JSON body:
+
+```json
+{
+  "name": "Developer",
+  "role": "Software Engineer"
+}
+```
+
+Bruno helps developers test APIs without manually creating requests through scripts.
+
+---
+
+## 6.3 Gitg — Graphical Git Management
+
+**Application:** Gitg
+
+Gitg provides a graphical way to inspect Git repositories.
+
+### Features
+
+- Commit history.
+- Branch visualization.
+- Repository browsing.
+- Change inspection.
+- Commit details.
+
+### Basic workflow
+
+Open a repository in Gitg through the application launcher or terminal:
+
+```bash
+gitg
+```
+
+Select the repository and inspect its branches and commit history.
+
+---
+
+## 6.4 GNOME System Monitor
+
+**Application:** GNOME System Monitor
+
+System Monitor provides a graphical view of system resource usage.
+
+### Features
+
+- CPU utilization.
+- Memory usage.
+- Process monitoring.
+- Resource inspection.
+- Process management.
+
+### Why developers need it
+
+Developers often run multiple applications simultaneously:
+
+- Code editors.
+- Development servers.
+- Databases.
+- Android emulators.
+- Build processes.
+- Browser windows.
+
+System Monitor helps identify applications consuming excessive system resources.
+
+---
+
+# 7. Custom Developer Utility — dev-project
+
+**Utility:** `dev-project`  
+**Installation location:** `/usr/local/bin/dev-project`
+
+The project generator is one of the custom utilities developed for DEVELOPER_OS_024.
+
+Its purpose is to reduce repetitive project setup.
+
+Instead of manually creating directories and starter files every time, developers can use a common command to start a new project.
+
+## 7.1 Main purpose
+
+The project generator is designed to provide:
+
+- Project creation.
+- Consistent project directories.
+- Language-specific starter structures.
+- Initial project documentation.
+- Git initialization where supported.
+- A common developer workflow.
+
+## 7.2 Open the generator
+
+Run:
 
 ```bash
 dev-project
 ```
 
-The utility displays available project types and their usage.
+The utility displays its usage information and supported project types.
 
-Example project creation:
+For the current script, the usage format is:
 
-```bash
-dev-project node
-dev-project python
-dev-project php
-dev-project java
-dev-project react-native
+```text
+dev-project <type>
 ```
 
-The exact project templates depend on the implementation of each generator.
+The supported types and exact template behavior should be checked against the installed generator script.
 
-#### Project generator capabilities
+## 7.3 Check the generator implementation
 
-The generator is designed to:
+Inspect the installed utility:
 
-- Create project directories.
-- Initialize language-specific starter structures.
-- Generate a README file.
-- Initialize a Git repository.
-- Organize new projects under the user's Projects directory.
+```bash
+cat /usr/local/bin/dev-project
+```
 
-React Native and Expo project creation requires an internet connection to retrieve the necessary packages and templates.
+Check permissions:
 
-### 6.2 Default Projects Directory
+```bash
+ls -l /usr/local/bin/dev-project
+```
 
-New users receive a standard Projects directory through the system skeleton configuration.
+Check command availability:
+
+```bash
+command -v dev-project
+```
+
+## 7.4 Example project workflow
+
+The following illustrates the intended workflow; use the exact type names supported by the installed script.
+
+```bash
+dev-project <type>
+```
+
+The generator creates a project under the user's Projects directory.
+
+Example expected structure:
+
+```text
+Projects/
+└── my-project/
+    ├── README.md
+    ├── .git/
+    └── source-files/
+```
+
+The exact generated files depend on the project template.
+
+## 7.5 Project directory
+
+The standard workspace is:
 
 ```text
 ~/Projects/
 ```
 
-This provides a consistent location for organizing development work.
+Developers can access it using:
 
-### 6.3 Developer Welcome Guide
+```bash
+cd ~/Projects
+```
 
-A developer welcome guide is provided through the default user environment.
+List projects:
 
-It introduces:
+```bash
+ls -la ~/Projects
+```
 
-- The DEVELOPER_OS_024 environment.
-- Desktop customization.
-- Programming languages.
-- Developer applications.
-- Terminal tools.
-- Project organization.
+Open the workspace in VS Code:
 
----
-
-## 7. AI Development Assistant — Future Module
-
-An integrated AI coding assistant is part of the long-term project roadmap.
-
-The intended design is to support both local and cloud-based AI providers.
-
-Planned capabilities:
-
-- Code explanation.
-- Code generation.
-- Debugging assistance.
-- Error analysis.
-- Documentation generation.
-- Project-level assistance.
-- Development workflow support.
-
-The architecture is intended to support configurable AI providers rather than depend on a single service.
-
-**Status:** Planned. Not represented as a completed, working application in the current ISO.
-
-Heavy local AI models will remain optional because they require substantial storage and memory.
+```bash
+code ~/Projects
+```
 
 ---
 
-## 8. Planned Developer Dashboard
+# 8. Default Developer Environment
 
-A centralized developer dashboard is planned to provide quick access to common development activities.
+The distribution is designed to organize development work inside the user's home directory.
 
-Potential modules:
-
-- Installed developer tools.
-- Programming language versions.
-- Project shortcuts.
-- Git repository shortcuts.
-- Environment setup.
-- Development utilities.
-- AI assistant integration.
-
-**Status:** Future development.
-
----
-
-## 9. Planned Dependency and Environment Manager
-
-The long-term goal is to simplify installation and configuration of development dependencies.
-
-Planned features:
-
-- Install development toolchains.
-- Set up language-specific environments.
-- Configure common frameworks.
-- Install additional packages.
-- Check missing dependencies.
-- Simplify environment preparation.
-
-This is intended to complement APT and the existing language-specific package managers, not replace them.
-
-**Status:** Future development.
-
----
-
-## 10. Project Directory Structure
-
-The expected developer workspace is:
+Expected layout:
 
 ```text
 /home/<username>/
@@ -570,325 +1238,403 @@ The expected developer workspace is:
 ├── Projects/
 │   ├── node-project/
 │   ├── python-project/
-│   ├── php-project/
 │   ├── java-project/
-│   └── react-native-project/
+│   └── php-project/
 │
-├── Downloads/
 ├── Documents/
+├── Downloads/
 ├── Pictures/
 └── Videos/
 ```
 
-### Cubic ISO project structure
+### Benefits
 
-The current ISO customization project uses Cubic.
-
-```text
-DEVOS/
-│
-├── backup-live/
-├── backup-root/
-│
-├── source-disk/
-│
-├── custom-root/
-│   ├── etc/
-│   ├── usr/
-│   ├── opt/
-│   └── boot/
-│
-├── custom-live/
-├── custom-disk/
-│
-├── partition-1.img
-├── partition-2.img
-│
-├── cubic.conf
-│
-└── developer-os-0.2.iso
-```
-
-**Important directories:**
-
-- `source-disk/` – Extracted source Ubuntu ISO contents.
-- `custom-root/` – Customized Linux root filesystem.
-- `custom-live/` – Live environment customization.
-- `custom-disk/` – Generated customized ISO filesystem.
-- `backup-root/` and `backup-live/` – Project backup directories.
-- `partition-1.img` and `partition-2.img` – Boot-related partition image files.
-- `developer-os-0.2.iso` – Generated distribution image.
+- One central location for development projects.
+- Easier backup and migration.
+- Cleaner home directory.
+- Consistent project organization.
+- Easier integration with project-generation utilities.
 
 ---
 
-## 11. Building the Distribution
+# 9. Mobile Application Development
 
-### Requirements
+DEVELOPER_OS_024 is intended to support cross-platform mobile development.
 
-The current build process uses:
+## 9.1 React Native
 
-- Ubuntu 24.04-compatible build environment.
-- ARM64 Ubuntu Desktop source ISO.
-- Cubic ISO Creator.
-- Sufficient disk space.
-- Internet connection for package installation.
-- QEMU for virtual-machine testing.
+React Native allows developers to create mobile applications using JavaScript or TypeScript and React.
 
-### Source ISO
+### Development use cases
 
-The current distribution is based on:
+- Android applications.
+- Cross-platform mobile applications.
+- API-integrated applications.
+- Reusable UI components.
+- Mobile application development workflows.
 
-**Ubuntu 24.04.5 LTS Desktop ARM64**
+## 9.2 Expo
 
-The ARM64 image must be used for the current ARM64 build.
+Expo provides tooling around React Native development.
 
-An AMD64 build should be created separately using an AMD64 Ubuntu source ISO.
+It simplifies project creation, development servers, application testing, and builds.
 
-### Build workflow
+### Typical workflow
 
-1. Install Cubic in the Ubuntu build environment.
-2. Create a new Cubic project.
-3. Select the Ubuntu ARM64 source ISO.
-4. Extract the source filesystem.
-5. Customize the Linux root filesystem.
-6. Install development tools and applications.
-7. Configure the GNOME desktop.
-8. Add custom utilities and branding.
-9. Configure the live environment.
-10. Generate the customized ISO.
-11. Validate the resulting ISO.
-12. Test booting in a virtual machine.
+If Node.js and the required Expo tooling are available:
 
-### ISO generation
+```bash
+npx create-expo-app@latest MyMobileApp
+```
 
-The generated image is:
+Enter the project:
+
+```bash
+cd MyMobileApp
+```
+
+Start the development server:
+
+```bash
+npx expo start
+```
+
+Expo provides development options based on the available device and emulator setup.
+
+### Important iOS limitation
+
+React Native and Expo projects can be developed on Linux.
+
+However, native iOS builds, Apple code signing, and App Store distribution require macOS and Xcode.
+
+---
+
+# 10. AI Development Assistant — Planned Feature
+
+The project roadmap includes an integrated AI coding assistant.
+
+The goal is to make AI-powered development tools accessible directly from the operating system.
+
+### Planned functionality
+
+- Code explanation.
+- Code generation.
+- Debugging assistance.
+- Error analysis.
+- Documentation generation.
+- Project-level assistance.
+- Development workflow guidance.
+
+### Planned provider architecture
+
+The intended design supports:
+
+**Cloud AI providers**
+
+For hosted AI services and API-based coding assistance.
+
+**Local AI models**
+
+For developers who prefer locally running models.
+
+### Storage strategy
+
+Large AI models will not be included in the standard ISO.
+
+They will be installed separately when required to keep the distribution's download size and storage requirements manageable.
+
+**Release status:** Planned. Not included as a verified working feature in v0.2.
+
+---
+
+# 11. Developer Dashboard — Planned Feature
+
+A centralized developer dashboard is planned.
+
+The objective is to provide one place for accessing development-related information and utilities.
+
+### Planned modules
+
+- Installed development tools.
+- Programming language versions.
+- Project shortcuts.
+- Git repositories.
+- Environment setup.
+- Dependency management.
+- AI assistant access.
+- System resource information.
+
+**Release status:** Planned.
+
+---
+
+# 12. Dependency and Environment Manager — Planned Feature
+
+A future environment manager is intended to simplify development setup.
+
+### Planned capabilities
+
+- Install language runtimes.
+- Install frameworks.
+- Install project dependencies.
+- Configure common development environments.
+- Check installed versions.
+- Detect missing dependencies.
+- Simplify new-project setup.
+
+The manager will complement existing tools such as APT, npm, pip, Composer, Maven, and Gradle.
+
+**Release status:** Planned.
+
+---
+
+# 13. Build and ISO Generation
+
+The current distribution is built using Cubic.
+
+Cubic provides a graphical environment for extracting, modifying, and rebuilding Ubuntu installation images.
+
+## 13.1 Build environment
+
+The current development environment uses:
+
+| Component | Technology |
+|---|---|
+| Build OS | Ubuntu 24.04-based environment |
+| Source ISO | Ubuntu 24.04.5 Desktop ARM64 |
+| ISO customization | Cubic |
+| ISO manipulation | xorriso |
+| Architecture | ARM64 |
+| Testing | QEMU and UEFI |
+
+## 13.2 Build steps
+
+1. Download the official Ubuntu 24.04.5 Desktop ARM64 ISO.
+2. Open Cubic.
+3. Create the DEVELOPER_OS_024 project.
+4. Select the source Ubuntu ISO.
+5. Extract the source filesystem.
+6. Enter the customization terminal.
+7. Install required packages.
+8. Configure the desktop environment.
+9. Add developer utilities.
+10. Configure live environment files.
+11. Review boot configuration.
+12. Generate the customized ISO.
+13. Inspect the generated image.
+14. Test the image in a virtual machine.
+
+## 13.3 Generated image
 
 ```text
 developer-os-0.2.iso
 ```
 
-The ISO volume label is:
+Volume label:
 
 ```text
 DEVELOPER_OS_024
 ```
 
-The image is approximately 6.5 GB in the current development build.
+Approximate current image size:
+
+```text
+6.5 GB
+```
 
 ---
 
-## 12. Testing and Virtualization
+# 14. Testing and Validation
 
-### QEMU
+The current release has undergone initial ISO validation.
 
-QEMU is used to test ARM64 boot functionality.
+## 14.1 ISO validation
 
-The test environment uses:
+The generated ISO was inspected using xorriso.
+
+Validation included:
+
+- Reading the ISO filesystem.
+- Checking the volume label.
+- Inspecting El Torito boot metadata.
+- Detecting the EFI boot image.
+- Checking the generated image structure.
+
+## 14.2 QEMU ARM64 testing
+
+The ARM64 testing environment uses:
 
 - `qemu-system-aarch64`
 - AAVMF UEFI firmware.
 - ARM virtual machine hardware.
 - Virtio graphics.
-- Ubuntu ARM64 ISO media.
+- ISO boot media.
 
-### UTM
+The generated ISO successfully reached the UEFI boot menu in QEMU.
 
-UTM is the planned macOS testing environment.
+This confirms that the boot process has started, but the live desktop and application functionality still need complete validation.
 
-The ARM64 ISO can be transferred to an Apple Silicon Mac and tested in an ARM64 UTM virtual machine.
+## 14.3 UTM testing
 
-### Current validation status
+The next validation stage is testing the generated ARM64 ISO in UTM on an Apple Silicon Mac.
 
-| Test | Status |
+The planned tests include:
+
+- UEFI boot.
+- Live desktop startup.
+- Display resolution.
+- Keyboard and mouse.
+- Network connectivity.
+- Developer applications.
+- Terminal functionality.
+- Development toolchain.
+- Installation workflow.
+
+---
+
+# 15. Release Feature Status
+
+The following table distinguishes current development work from features that still require testing or implementation.
+
+| Feature | v0.2 status |
 |---|---|
-| ISO file generated | Completed |
-| ISO filesystem readable | Completed |
-| ISO volume label verified | Completed |
-| EFI boot metadata detected | Completed |
-| QEMU ARM64 environment installed | Completed |
-| UEFI boot menu displayed in QEMU | Completed |
-| Live desktop loading | Pending confirmation |
-| Application functionality testing | Pending |
-| UTM testing on macOS | Pending |
+| Ubuntu 24.04.5 LTS ARM64 base | Implemented |
+| Cubic customization project | Implemented |
+| Custom ISO generation | Generated |
+| DEVELOPER_OS_024 ISO branding | Verified |
+| EFI boot metadata | Detected |
+| QEMU UEFI boot menu | Verified |
+| GNOME desktop customization | Configured |
+| Nord terminal styling | Configured |
+| JetBrains Mono terminal font | Configured |
+| Developer toolchain | Requires final installation verification |
+| VS Code | Requires final functionality verification |
+| Bruno API client | Requires final functionality verification |
+| Git and GitHub CLI | Requires final installation verification |
+| Gitg | Requires final installation verification |
+| System Monitor | Requires final installation verification |
+| dev-project utility | Initial implementation |
+| AI coding assistant | Planned |
+| Developer dashboard | Planned |
+| Dependency manager | Planned |
+| Live desktop boot test | Pending |
+| UTM testing | Pending |
 | Fresh installation testing | Pending |
 
-The appearance of the boot menu confirms that the ISO starts its boot process. It does not yet prove that every desktop component or installed application works correctly.
+---
+
+# 16. Known Limitations
+
+This is an early development build, not a production-certified Linux distribution.
+
+Known limitations include:
+
+1. The current ISO targets ARM64 systems.
+2. AMD64 requires a separate distribution build.
+3. Full live-desktop testing is still pending.
+4. Bundled applications require individual functionality testing.
+5. Some development tools require additional configuration after installation.
+6. Mobile development depends on the installed SDKs and external device tooling.
+7. Native iOS builds require macOS and Xcode.
+8. Local AI models are not included in the standard image.
+9. The AI assistant, dashboard, and advanced environment manager are planned features.
+10. The final Cubic generation screen reported an error even though an ISO image was produced; the image therefore still requires complete boot and installation validation.
 
 ---
 
-## 13. Platform Compatibility
+# 17. Developer Quick Reference
 
-### Current target: ARM64
-
-The current release targets ARM64 systems.
-
-Examples:
-
-- Apple Silicon virtualization environments.
-- ARM64 development machines.
-- ARM64-compatible virtual machines.
-
-### Future target: AMD64
-
-A separate AMD64 release is planned for conventional x86-64 computers.
-
-It will require a separate build and validation process.
-
-### iOS Development Limitation
-
-The distribution can support cross-platform mobile development using React Native and Expo.
-
-However, native iOS compilation, signing, and App Store distribution require macOS and Apple's Xcode toolchain.
-
-DEVELOPER_OS_024 does not replace those Apple-specific requirements.
-
----
-
-## 14. Security and Package Management
-
-The distribution retains Ubuntu's underlying package management infrastructure.
-
-Developers can use:
-
-```bash
-sudo apt update
-sudo apt upgrade
-```
-
-Language-specific package managers remain available for their respective ecosystems:
-
-```bash
-npm
-pnpm
-pip
-composer
-maven
-gradle
-```
-
-Development dependencies should be installed through trusted package repositories and official project sources.
-
-The custom distribution should preserve Ubuntu security updates and avoid unnecessary modifications to core operating-system identity and package infrastructure.
-
----
-
-## 15. Development Roadmap
-
-### Phase 1 — Ubuntu Foundation
-
-- [x] Ubuntu 24.04.5 LTS ARM64 base.
-- [x] Cubic project setup.
-- [x] ARM64 filesystem customization.
-- [x] Initial custom ISO generation.
-
-### Phase 2 — Developer Toolchain
-
-- [x] Developer toolchain preparation.
-- [x] VS Code integration.
-- [x] Bruno API client.
-- [x] Git and developer utilities.
-- [x] Default developer workspace.
-
-### Phase 3 — Desktop Customization
-
-- [x] GNOME desktop customization.
-- [x] WhiteSur-inspired visual direction.
-- [x] Nord terminal profile.
-- [x] JetBrains Mono terminal font.
-- [x] Desktop visual assets.
-
-### Phase 4 — Developer Utilities
-
-- [x] Initial `dev-project` utility.
-- [x] Node.js project generation support.
-- [x] Python project generation support.
-- [x] PHP project generation support.
-- [x] Java project generation support.
-- [x] React Native / Expo project generation support.
-- [x] Default Projects directory.
-- [x] Developer welcome guide.
-
-### Phase 5 — ISO Validation
-
-- [x] Generate ARM64 ISO.
-- [x] Inspect ISO filesystem.
-- [x] Verify EFI boot metadata.
-- [x] Install QEMU ARM64 testing tools.
-- [x] Reach QEMU UEFI boot menu.
-- [ ] Confirm live desktop starts.
-- [ ] Test bundled applications.
-- [ ] Test on macOS using UTM.
-- [ ] Investigate Cubic's final 99.9% generation error.
-
-### Phase 6 — Advanced Developer Experience
-
-- [ ] Integrated AI coding assistant.
-- [ ] Local and cloud AI provider configuration.
-- [ ] Developer dashboard.
-- [ ] Dependency and environment manager.
-- [ ] Improved first-login experience.
-- [ ] One-click development environment setup.
-- [ ] Additional project templates.
-
-### Phase 7 — Release Engineering
-
-- [ ] Complete ARM64 validation.
-- [ ] ISO size optimization.
-- [ ] Fresh installation testing.
-- [ ] Release documentation.
-- [ ] Versioned release process.
-- [ ] Separate AMD64 distribution build.
-
----
-
-## 16. Known Limitations
-
-1. The current release is ARM64-specific.
-2. AMD64 requires a separate build.
-3. The live desktop and application functionality still require validation.
-4. React Native and Expo project generation requires internet access.
-5. Local AI models are not included in the current ISO.
-6. Native iOS builds require macOS and Xcode.
-7. The AI assistant, developer dashboard, and advanced dependency manager are roadmap features.
-8. A successful UEFI boot-menu display does not guarantee a successful installation or complete live desktop.
-
----
-
-## 17. Project Goals
-
-DEVELOPER_OS_024 is intended to become more than a customized Ubuntu desktop.
-
-The long-term goal is a developer-oriented operating system that provides:
-
-- A ready-to-use programming environment.
-- Multiple language ecosystems.
-- Integrated development applications.
-- Automated project creation.
-- Centralized development utilities.
-- AI-assisted programming.
-- A consistent desktop experience.
-- A simplified development setup process.
-
-The focus is on reducing repetitive setup work so developers can spend more time building software.
-
----
-
-## 18. Project Information
-
-| Property | Value |
+| Task | Command |
 |---|---|
-| Project | DEVELOPER_OS_024 |
-| Type | Custom Linux distribution |
-| Base | Ubuntu 24.04.5 LTS |
-| Architecture | ARM64 / AArch64 |
-| Desktop | GNOME |
-| Theme direction | WhiteSur + Nord |
-| Terminal font | JetBrains Mono |
-| ISO customization | Cubic |
-| ISO generation | xorriso |
-| Current image | `developer-os-0.2.iso` |
-| Development status | Active development |
+| Check Ubuntu version | `cat /etc/os-release` |
+| Check architecture | `uname -m` |
+| Update packages | `sudo apt update` |
+| Upgrade packages | `sudo apt upgrade` |
+| Check Git | `git --version` |
+| Check Node.js | `node --version` |
+| Check npm | `npm --version` |
+| Check pnpm | `pnpm --version` |
+| Check Python | `python3 --version` |
+| Check Java | `java --version` |
+| Check PHP | `php --version` |
+| Check GCC | `gcc --version` |
+| Check CMake | `cmake --version` |
+| Check Rust | `rustc --version` |
+| Check Composer | `composer --version` |
+| Check Maven | `mvn --version` |
+| Open VS Code | `code .` |
+| Open Gitg | `gitg` |
+| Open project generator | `dev-project` |
+| Open Projects directory | `cd ~/Projects` |
+
+These commands assume the corresponding applications and tools are installed and available in the user's PATH.
 
 ---
 
-**DEVELOPER_OS_024 — One Operating System. Multiple Development Ecosystems. A Better Starting Point for Building Software.**
+# 18. Future Development Roadmap
+
+## v0.3 — Developer Experience
+
+Planned improvements:
+
+- Complete ARM64 validation.
+- Improve first-login experience.
+- Refine GNOME desktop styling.
+- Improve project generator templates.
+- Add more language-specific project templates.
+- Verify all bundled developer applications.
+- Improve developer documentation.
+
+## v0.4 — Developer Automation
+
+Planned improvements:
+
+- Dependency installer.
+- Development environment manager.
+- Project management utility.
+- Improved Git workflows.
+- One-click development setup.
+
+## v0.5 — AI Integration
+
+Planned improvements:
+
+- AI coding assistant.
+- Cloud AI provider support.
+- Local model support.
+- Code explanation.
+- Debugging assistance.
+- Project-level AI assistance.
+
+## v1.0 — Stable Developer Distribution
+
+Planned release goals:
+
+- Complete ARM64 validation.
+- Separate AMD64 release.
+- Full installation testing.
+- Tested application catalogue.
+- Stable desktop customization.
+- Documented build process.
+- Release and update strategy.
+
+---
+
+# 19. Project Philosophy
+
+DEVELOPER_OS_024 is built around one principle:
+
+**A developer should spend more time building software and less time preparing the development environment.**
+
+The project combines the flexibility of Ubuntu with a customized desktop, a multi-language development environment, developer-focused applications, and automation utilities.
+
+The long-term vision is to provide a practical starting point for developers working across web, mobile, backend, systems, and AI development.
+
+---
+
+## DEVELOPER_OS_024
+
+**Build. Code. Test. Create.**
+
+*A developer-focused Linux environment designed to make software development easier to start and simpler to manage.*
+
